@@ -1,1 +1,0 @@
-Radosław Chrzanowski
