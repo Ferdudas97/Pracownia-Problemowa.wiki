@@ -19,4 +19,4 @@ Kolejnym krokiem jest stworzenie już własciwych struktur wykorzystywanych podc
 6. Jeżeli droga jest dwukierunkowa  to powtarzamy pkt 1-5, z tym że liczba pasów dla każdego z kierunków jest równa połowie wszystkich pasów drogi.
 # Connector - skrzyżowania
 Gdy już wszystkie Node zostały stworzone następuje proces łączenia. Wcześniej wspomniany Connector posiada mapę (NodeId, List<Node>) wszystkich komórek które nie posiadają lewego lub prawego sąsiada. Jeżeli rozmiar List<Node> jest wiekszy od 2 (czyli, dany node jest skrzyżowaniem) to usuwamy sąsiadów TOP oraz BOTTOM.
-Następnie dla każdej komórki z listy losujemy dla każdego brakującego sąsiada nową komórke, oraz odpowiednio ustawiamy sąsiędztwa.
+Następnie dla każdej komórki z listy losujemy dla każdego brakującego sąsiada nową komórke z tej samej listy, oraz odpowiednio ustawiamy sąsiędztwa.
