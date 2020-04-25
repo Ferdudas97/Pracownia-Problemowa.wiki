@@ -13,7 +13,7 @@ Czy wszystkie pojazdy powinny mieć taki sam rozmiar?
 Pozdrawiam,
 Radosław Chrzanowski
 
-## Wojciech Turek
+## dr hab. inż. Wojciech Turek
 Dziękuję za aktualizację postępów.
 
 Nie do końca rozumiem co jest na screenach - wygląda jak część ulic z
