@@ -1,5 +1,5 @@
 Mail - 29.03.2020
-### Wojciech Turek
+### dr hab. inż. Wojciech Turek
 Witam,
 
 Zgodnie z opisem tematu chciałbym by w ramach Pracowni Problemowej
